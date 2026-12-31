@@ -19,6 +19,8 @@ I build full-stack applications, AI-powered workflows and developer tools. My wo
 
 I enjoy taking a problem from product idea to architecture, implementation, testing and deployment. I use AI-assisted development tools as part of my workflow while validating changes through code, tests, logs and runtime behaviour.
 
+**Open to AI/LLM, Backend and Software Engineering roles.**
+
 **Areas I'm interested in**
 - AI / Agentic AI Engineering
 - Full-Stack and Backend Engineering
@@ -29,7 +31,7 @@ I enjoy taking a problem from product idea to architecture, implementation, test
 
 <div align="center">
 
-**50 public repositories** · **10+ substantial software builds** · **2 technical learning publications**
+**50 public repositories** · **10+ substantial software builds** · **2 free learning books**
 
 AI & Agentic Systems · Full-Stack Products · APIs & Data · Playwright & CI
 
@@ -47,26 +49,27 @@ Worked on a MERN application involving React, Node.js, Express, MongoDB, JWT aut
 
 ## Selected Projects
 
-### 1. [AXLY Studio](https://github.com/Ravikiran9988/axly-studio) · [Website](https://studio.axly.in)
-A link-management platform with a React frontend, Express API, PostgreSQL persistence and a separate Telegram bot. Includes short links, QR generation, click analytics, campaigns, custom domains, workspaces, API keys, webhooks and moderation tools.
+### 1. [AXLY Chaperone](https://github.com/Ravikiran9988/axly-chaperone)
+An AI-agent security and governance gateway for controlled tool execution. It implements default-deny policy evaluation, human approvals, restricted adapters, independent outcome verification and hash-chained audit logging.
 
-**Stack:** React, Vite, Node.js, Express, PostgreSQL, Telegram Bot, Docker
+**Recognition:** 12th of 179 shortlisted projects, Homingo Hack Days 2026  
+**Stack:** Python, FastAPI, React, PostgreSQL, MCP  
+**Status:** Pre-1.0 development; no shared public hosted demo yet.
 
-### 2. [Axly DSA Tracker](https://github.com/Ravikiran9988/axly-dsa-tracker) · [Live app](https://dsatracker.axly.in)
-A DSA learning and practice platform with coding problems, Daily Challenges, progress tracking, leaderboards, AI coaching, admin workflows and a separate Docker-based code execution service.
-
-**Stack:** React, Node.js, Express, PostgreSQL, Docker, Playwright
-
-### 3. [AXLY Gateway](https://github.com/Ravikiran9988/Axly-Gateway)
+### 2. [AXLY Gateway](https://github.com/Ravikiran9988/Axly-Gateway)
 A self-hosted, OpenAI-compatible LLM gateway. It connects Gemini, Groq and OpenAI through configurable model routing, credential pools, fallback policies, cooldowns, circuit breakers, request logs and analytics.
 
 **Stack:** FastAPI, Python, React, PostgreSQL, Docker, LLM APIs
 
-### 4. [AXLY Chaperone](https://github.com/Ravikiran9988/axly-chaperone)
-An AI-agent security and governance gateway for controlled tool execution. It implements default-deny policy evaluation, human approvals, restricted adapters, independent outcome verification and hash-chained audit logging.
+### 3. [Axly DSA Tracker](https://github.com/Ravikiran9988/axly-dsa-tracker) · [Live app](https://dsatracker.axly.in)
+A DSA learning and practice platform with coding problems, Daily Challenges, progress tracking, leaderboards, AI coaching, admin workflows and a separate Docker-based code execution service.
 
-**Stack:** Python, FastAPI, React, PostgreSQL, MCP  
-**Status:** Pre-1.0 development; no shared public hosted demo yet.
+**Stack:** React, Node.js, Express, PostgreSQL, Docker, Playwright
+
+### 4. [AXLY Studio](https://github.com/Ravikiran9988/axly-studio) · [Website](https://studio.axly.in)
+A link-management platform with a React frontend, Express API, PostgreSQL persistence and a separate Telegram bot. Includes short links, QR generation, click analytics, campaigns, custom domains, workspaces, API keys, webhooks and moderation tools.
+
+**Stack:** React, Vite, Node.js, Express, PostgreSQL, Telegram Bot, Docker
 
 ### 5. [Fixsembly](https://github.com/Ravikiran9988/Fixsembly) · [Project site](https://fixsembly.axly.in)
 A multi-agent software repair workflow using Architect, Coder and Reviewer stages. It analyses Python test failures, proposes focused patches, runs verification and records repair evidence.
@@ -108,7 +111,9 @@ A FastAPI catalog backend using async SQLAlchemy, PostgreSQL, Alembic and snapsh
 
 - [Merged contribution to Clipy](https://github.com/clipy-recorder/clipy/pull/1093) — fixed transcription segments collapsing during silence trimming and added regression coverage.
 
-## Technical Publications
+## Learning Books
+
+Free to read on GitHub, created with AI assistance.
 
 - [Python: Zero to Advanced](https://github.com/Ravikiran9988/python-zero-to-advanced-book) — a 45-chapter learning book with assignments, workshops and portfolio projects.
 - [ML + Deep Learning Fundamentals](https://github.com/Ravikiran9988/ML-DL-Fundamentals) — a 10-day learning path from ML foundations to Transformers and GenAI.
@@ -156,19 +161,16 @@ A FastAPI catalog backend using async SQLAlchemy, PostgreSQL, Alembic and snapsh
 
 <div align="center">
 
-<img width="900" src="./assets/github-stats.svg" alt="GitHub Stats" />
-
-<br/>
-
 <img width="900" src="./assets/top-languages.svg" alt="Top Languages" />
-
-<br/>
-
-<img width="900" src="./assets/activity.svg" alt="Contribution Activity" />
 
 </div>
 
 ## Connect
+
+- **Portfolio:** https://ravikiran9988.github.io/portfolio/
+- **LinkedIn:** https://www.linkedin.com/in/medicharla-ravi-kiran/
+- **Email:** medicharlaravikiran88@gmail.com
+# Connect
 
 - **Portfolio:** https://ravikiran9988.github.io/portfolio/
 - **LinkedIn:** https://www.linkedin.com/in/medicharla-ravi-kiran/
