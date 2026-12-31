@@ -90,12 +90,7 @@ An AI-assisted CRM with lead scoring, sales assistance, follow-up generation, le
 
 **Stack:** React, Node.js, Express, MongoDB, Playwright, Docker
 
-### 9. [Free Food Hyderabad](https://github.com/Ravikiran9988/Free-food-hyd) · [Website](https://freefood.axly.in)
-A community-powered free-meal discovery platform with map-based and geospatial search, time-aware event listings, community feedback, moderation and a data synchronization pipeline.
-
-**Stack:** React, TypeScript, FastAPI, PostgreSQL, PostGIS, Leaflet, Playwright
-
-### 10. [Product Catalog API](https://github.com/Ravikiran9988/product-catalog-api) · [API docs](https://product-catalog-api-ag6j.onrender.com/docs)
+### 9. [Product Catalog API](https://github.com/Ravikiran9988/product-catalog-api) · [API docs](https://product-catalog-api-ag6j.onrender.com/docs)
 A FastAPI catalog backend using async SQLAlchemy, PostgreSQL, Alembic and snapshot-stable cursor pagination, with tests for pagination consistency.
 
 **Stack:** Python, FastAPI, PostgreSQL, SQLAlchemy, Alembic, Docker, Pytest
