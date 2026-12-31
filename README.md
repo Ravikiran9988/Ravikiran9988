@@ -11,6 +11,8 @@
 
 </div>
 
+<p align="center"><b>Open to AI/LLM, Backend and Software Engineering roles</b></p>
+
 ## About
 
 I'm **Ravi Kiran**, a Computer Science Engineering graduate from **Vaagdevi College of Engineering, Warangal**, and an **Agentic AI Intern alumnus at Innomatics Research Labs**.
@@ -18,8 +20,6 @@ I'm **Ravi Kiran**, a Computer Science Engineering graduate from **Vaagdevi Coll
 I build full-stack applications, AI-powered workflows and developer tools. My work spans product engineering, LLM integrations, RAG, multi-agent systems, MCP security, backend APIs, databases, automated testing and deployment.
 
 I enjoy taking a problem from product idea to architecture, implementation, testing and deployment. I use AI-assisted development tools as part of my workflow while validating changes through code, tests, logs and runtime behaviour.
-
-**Open to AI/LLM, Backend and Software Engineering roles.**
 
 **Areas I'm interested in**
 - AI / Agentic AI Engineering
@@ -55,6 +55,8 @@ An AI-agent security and governance gateway for controlled tool execution. It im
 **Recognition:** 12th of 179 shortlisted projects, Homingo Hack Days 2026  
 **Stack:** Python, FastAPI, React, PostgreSQL, MCP  
 **Status:** Pre-1.0 development; no shared public hosted demo yet.
+
+<img width="900" src="https://raw.githubusercontent.com/Ravikiran9988/axly-chaperone/main/screenshots/dashboard.png" alt="AXLY Chaperone security dashboard" />
 
 ### 2. [AXLY Gateway](https://github.com/Ravikiran9988/Axly-Gateway)
 A self-hosted, OpenAI-compatible LLM gateway. It connects Gemini, Groq and OpenAI through configurable model routing, credential pools, fallback policies, cooldowns, circuit breakers, request logs and analytics.
@@ -157,20 +159,7 @@ Free to read on GitHub, created with AI assistance.
 - MongoDB — MongoDB
 - MERN Stack Development — TASK & Edunet Foundation
 
-## GitHub Activity
-
-<div align="center">
-
-<img width="900" src="./assets/top-languages.svg" alt="Top Languages" />
-
-</div>
-
 ## Connect
-
-- **Portfolio:** https://ravikiran9988.github.io/portfolio/
-- **LinkedIn:** https://www.linkedin.com/in/medicharla-ravi-kiran/
-- **Email:** medicharlaravikiran88@gmail.com
-# Connect
 
 - **Portfolio:** https://ravikiran9988.github.io/portfolio/
 - **LinkedIn:** https://www.linkedin.com/in/medicharla-ravi-kiran/
