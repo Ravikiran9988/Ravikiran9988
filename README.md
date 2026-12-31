@@ -1,270 +1,159 @@
+# Medicharla Ravi Kiran
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0d0d2b,100:00c2ff&height=280&section=header&text=Medicharla%20Ravi%20Kiran&fontSize=55&fontColor=ffffff&fontAlignY=42&desc=Full-Stack%20Engineer%20%7C%20AI%20Automation%20%7C%20MERN%20%2B%20Python&descAlignY=62&descSize=18&descColor=ffffff&animation=fadeIn" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050507,50:10243a,100:00c2ff&height=230&section=header&text=Medicharla%20Ravi%20Kiran&fontSize=48&fontColor=ffffff&fontAlignY=40&desc=AI%20Engineering%20%7C%20Full-Stack%20Development%20%7C%20Automation&descAlignY=61&descSize=16&descColor=ffffff" />
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-00c2ff?style=for-the-badge)](https://ravikiran9988.github.io/portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/medicharla-ravi-kiran/)
+[![GitHub](https://img.shields.io/badge/GitHub-Ravikiran9988-181717?style=for-the-badge&logo=github)](https://github.com/Ravikiran9988)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:medicharlaravikiran88@gmail.com)
 
 </div>
 
+## About
+
+I'm **Ravi Kiran**, a Computer Science Engineering graduate from **Vaagdevi College of Engineering, Warangal**, and an **Agentic AI Intern alumnus at Innomatics Research Labs**.
+
+I build full-stack applications, AI-powered workflows and developer tools. My work spans product engineering, LLM integrations, RAG, multi-agent systems, MCP security, backend APIs, databases, automated testing and deployment.
+
+I enjoy taking a problem from product idea to architecture, implementation, testing and deployment. I use AI-assisted development tools as part of my workflow while validating changes through code, tests, logs and runtime behaviour.
+
+**Areas I'm interested in**
+- AI / Agentic AI Engineering
+- Full-Stack and Backend Engineering
+- LLM Applications, RAG and MCP
+- Software Quality Engineering and Test Automation
+
+## Highlights
+
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Visit_Now-00c2ff?style=for-the-badge)](https://ravikiran9988.github.io/portfolio/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/medicharla-ravi-kiran-565a872b5)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:medicharlaravikiran88@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ravikiran9988)
-[![Live Project](https://img.shields.io/badge/Live_Demo-22C55E?style=for-the-badge&logo=vercel&logoColor=white)](https://lead-desk.app/)
+**50 public repositories** · **10+ substantial software builds** · **2 technical learning publications**
+
+AI & Agentic Systems · Full-Stack Products · APIs & Data · Playwright & CI
 
 </div>
 
-<br/>
+> Repository count includes experiments, learning work and component repositories; it is not a count of completed products.
+
+## Experience
+
+**Agentic AI Intern — Innomatics Research Labs**  
+Worked with Python, FastAPI, prompt engineering, LangChain, RAG, LangGraph and multi-step AI agent workflows.
+
+**MERN Stack Intern — EY GDS & AICTE, Edunet Foundation**  
+Worked on a MERN application involving React, Node.js, Express, MongoDB, JWT authentication and REST APIs.
+
+## Selected Projects
+
+### 1. [AXLY Studio](https://github.com/Ravikiran9988/axly-studio) · [Website](https://studio.axly.in)
+A link-management platform with a React frontend, Express API, PostgreSQL persistence and a separate Telegram bot. Includes short links, QR generation, click analytics, campaigns, custom domains, workspaces, API keys, webhooks and moderation tools.
+
+**Stack:** React, Vite, Node.js, Express, PostgreSQL, Telegram Bot, Docker
+
+### 2. [Axly DSA Tracker](https://github.com/Ravikiran9988/axly-dsa-tracker) · [Live app](https://dsatracker.axly.in)
+A DSA learning and practice platform with coding problems, Daily Challenges, progress tracking, leaderboards, AI coaching, admin workflows and a separate Docker-based code execution service.
+
+**Stack:** React, Node.js, Express, PostgreSQL, Docker, Playwright
+
+### 3. [AXLY Gateway](https://github.com/Ravikiran9988/Axly-Gateway)
+A self-hosted, OpenAI-compatible LLM gateway. It connects Gemini, Groq and OpenAI through configurable model routing, credential pools, fallback policies, cooldowns, circuit breakers, request logs and analytics.
+
+**Stack:** FastAPI, Python, React, PostgreSQL, Docker, LLM APIs
+
+### 4. [AXLY Chaperone](https://github.com/Ravikiran9988/axly-chaperone)
+An AI-agent security and governance gateway for controlled tool execution. It implements default-deny policy evaluation, human approvals, restricted adapters, independent outcome verification and hash-chained audit logging.
+
+**Stack:** Python, FastAPI, React, PostgreSQL, MCP  
+**Status:** Pre-1.0 development; no shared public hosted demo yet.
+
+### 5. [Fixsembly](https://github.com/Ravikiran9988/Fixsembly) · [Project site](https://fixsembly.axly.in)
+A multi-agent software repair workflow using Architect, Coder and Reviewer stages. It analyses Python test failures, proposes focused patches, runs verification and records repair evidence.
+
+**Stack:** Python, FastAPI, LangGraph, React, PostgreSQL, Pytest, Docker  
+**Status:** Public repair execution remains disabled until isolated worker and sandbox infrastructure are configured.
+
+### 6. [RadiantSkincare](https://github.com/Ravikiran9988/RadiantSkincare) · [Project site](https://radiant.axly.in)
+A skincare and haircare education platform with guided assessments, routine planning, product-formulation references, ingredient intelligence, personal tracking, a Learning Hub and an AI Beauty Assistant.
+
+**Stack:** React, Node.js, Express, PostgreSQL, Drizzle, AI integrations  
+**Status:** Active development. Skin screening is cosmetic and non-diagnostic; the platform is not a medical service or cosmetics retailer.
+
+### 7. [AXLY Books](https://github.com/Ravikiran9988/axly-books) · [Live app](https://books.axly.in)
+A digital reading platform with a chapter-based reader, reading progress, bookmarks, comments and an administrator publishing CMS.
+
+**Stack:** Next.js, React, TypeScript, PostgreSQL, Drizzle, Vercel Blob
+
+### 8. [LeadDesk AI](https://github.com/Ravikiran9988/leaddesk-ai)
+An AI-assisted CRM with lead scoring, sales assistance, follow-up generation, lead management, analytics, role-based access, automated tests and CI workflows.
+
+**Stack:** React, Node.js, Express, MongoDB, Playwright, Docker
+
+### 9. [Free Food Hyderabad](https://github.com/Ravikiran9988/Free-food-hyd) · [Website](https://freefood.axly.in)
+A community-powered free-meal discovery platform with map-based and geospatial search, time-aware event listings, community feedback, moderation and a data synchronization pipeline.
+
+**Stack:** React, TypeScript, FastAPI, PostgreSQL, PostGIS, Leaflet, Playwright
+
+### 10. [Product Catalog API](https://github.com/Ravikiran9988/product-catalog-api) · [API docs](https://product-catalog-api-ag6j.onrender.com/docs)
+A FastAPI catalog backend using async SQLAlchemy, PostgreSQL, Alembic and snapshot-stable cursor pagination, with tests for pagination consistency.
+
+**Stack:** Python, FastAPI, PostgreSQL, SQLAlchemy, Alembic, Docker, Pytest
+
+## Other Builds
+
+- [SkillOS](https://github.com/Ravikiran9988/SkillOS) — graph-based AI career copilot and skill-gap platform.
+- [AI Engineer Roadmap Platform](https://github.com/Ravikiran9988/ai-engineer-roadmap-platform) — full-stack learning paths, practical assignments and progress tracking.
+- [Women Safety Application](https://github.com/Ravikiran9988/Women_Safety_Application) — React Native SOS app with backend location tracking and an admin dashboard.
+- [CAMX GTM Automation](https://github.com/Ravikiran9988/camx-gtm-automation) — Playwright scraping, company enrichment, AI-personalized outreach and Google Sheets export.
+- [RAG Customer Support Assistant](https://github.com/Ravikiran9988/RAG-Based-Customer-Support-Assistant) — PDF ingestion, FAISS retrieval and source-grounded responses.
+- [Online Retail Sales Analysis](https://github.com/Ravikiran9988/online-retail-sales-analysis) — Snowflake SQL analysis and Streamlit reporting.
+
+## Technical Publications
+
+- [Python: Zero to Advanced](https://github.com/Ravikiran9988/python-zero-to-advanced-book) — a 45-chapter learning book with assignments, workshops and portfolio projects.
+- [ML + Deep Learning Fundamentals](https://github.com/Ravikiran9988/ML-DL-Fundamentals) — a 10-day learning path from ML foundations to Transformers and GenAI.
+
+## Tech Stack
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2400&pause=900&color=00C2FF&center=true&vCenter=true&width=850&lines=B.Tech+CSE+Graduate+%40+Vaagdevi+College+of+Engineering;Agentic+AI+Intern+%40+Innomatics+Research+Labs;MERN+Stack+%7C+Python+%7C+LangChain+%7C+FastAPI;I+build+things+that+actually+ship;Check+out+my+portfolio+%F0%9F%91%87" alt="Typing SVG" />
-
-</div>
-
----
-
-<div align="center">
-
-### 🌐 [ravikiran9988.github.io/portfolio](https://ravikiran9988.github.io/portfolio/)
-*My full portfolio — projects, live demos, resume download & contact*
-
-</div>
-
----
-
-## 👋 About Me
-
-Hey, I'm **Ravi Kiran** — a **B.Tech CSE graduate from Vaagdevi College of Engineering, Warangal**, with experience as an **Agentic AI Intern at Innomatics Research Labs**, where I worked on multi-step LLM pipelines with LangChain, LangGraph, and RAG.
-
-I love turning ideas into things that actually work — an AI-assisted CRM with real test coverage, an automation pipeline that replaces manual prospecting, a deep learning model that reads skin conditions from a photo. I don't just write code — I ship it, test it, and deploy it.
-
-I pick things up fast, and I use **AI tools well** to build faster without cutting corners on quality.
-
-**Currently looking for:**
-
-```text
-→ Full-Stack Development (MERN)
-→ Backend / API Engineering (Python, FastAPI)
-→ AI / Agentic AI Engineering
-→ Software Testing & Automation
-```
-
----
-
-## 💼 Experience
-
-**🤖 Agentic AI Intern** — Innomatics Research Labs · *Feb 2026 – May 2026 · Remote*
-Designed multi-step agentic pipelines with LangChain, LangGraph, and RAG; built FastAPI-based AI backends with structured prompt engineering that measurably reduced hallucination rates.
-
-**⚡ MERN Stack Intern** — EY GDS & AICTE, Edunet Foundation · *Dec 2024 – Jan 2025 · Remote*
-Built a production-ready MERN application end-to-end — React UI, Node/Express REST APIs, MongoDB schema design — with JWT auth and consistent API error handling, under EY Global Delivery Services mentorship.
-
----
-
-## ⭐ Highlights
-
-<div align="center">
-
-🚀 **8+ production-focused projects** · ⭐ **30+ GitHub repositories**
-
-🤖 **AI Automation & Agentic AI** · 🧪 **Playwright E2E Testing & CI**
-
-📱 **React Native + MERN** · 🐍 **Python & FastAPI**
-
-</div>
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-<strong>Languages</strong><br>
-
+**Languages**  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-<br><strong>Frontend</strong><br>
-
-![React](https://img.shields.io/badge/React.js-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-
-<br><strong>Backend</strong><br>
-
+**Frontend & Backend**  
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
-<br><strong>AI / Agentic</strong><br>
-
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+**AI & Data**  
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-00c2ff?style=for-the-badge)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-00C2FF?style=for-the-badge)
+![MCP](https://img.shields.io/badge/MCP-6B46C1?style=for-the-badge)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Groq AI](https://img.shields.io/badge/Groq_AI-00c2ff?style=for-the-badge&logoColor=white)
-![Claude AI](https://img.shields.io/badge/Claude_AI-D97706?style=for-the-badge&logo=anthropic&logoColor=white)
 
-<br><strong>Databases</strong><br>
-
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+**Databases, Testing & Delivery**  
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-<br><strong>Testing & Automation</strong><br>
-
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
-<br><strong>Cloud & DevOps</strong><br>
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496DB?style=for-the-badge&logo=docker&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
 </div>
 
----
+## Certifications
 
-## 🚀 Featured Projects
+- Python Programming — Cisco Networking Academy
+- Oracle Database — Oracle University
+- MongoDB — MongoDB
+- MERN Stack Development — TASK & Edunet Foundation
 
-> 💡 *See all projects with live demos on my [portfolio](https://ravikiran9988.github.io/portfolio/)*
-
-### 🎯 LeadDesk AI — MERN CRM with AI-Assisted Lead Management
-
-> *A full-stack CRM with AI-assisted lead scoring, JWT auth with refresh tokens, and real-time notifications via Socket.io. Backed by a Playwright end-to-end test suite wired into GitHub Actions CI, so regressions get caught before they ship.*
-
-[![Repo](https://img.shields.io/badge/GitHub-Repo-181717?style=for-the-badge&logo=github)](https://github.com/Ravikiran9988/leaddesk-ai)
-[![Live](https://img.shields.io/badge/Live-Demo-22C55E?style=for-the-badge&logo=vercel)](https://lead-desk.app/)
-
-![React](https://img.shields.io/badge/React.js-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
-- ✅ AI-assisted lead scoring and JWT auth with refresh tokens
-- ✅ Real-time notifications via Socket.io
-- ✅ Playwright E2E suite wired into GitHub Actions CI
-
----
-
-### 🗄️ Product Catalog API — FastAPI + PostgreSQL
-
-> *A high-performance catalog API with snapshot-stable keyset pagination that stays consistent under concurrent writes over a large dataset. Async SQLAlchemy 2.0, Alembic migrations, containerized with Docker Compose, documented via Swagger/OpenAPI.*
-
-[![Repo](https://img.shields.io/badge/GitHub-Repo-181717?style=for-the-badge&logo=github)](https://github.com/Ravikiran9988/product-catalog-api)
-[![Live](https://img.shields.io/badge/Live-Demo-22C55E?style=for-the-badge&logo=render)](https://product-catalog-api-ag6j.onrender.com/docs)
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496DB?style=flat-square&logo=docker&logoColor=white)
-
-- ✅ Snapshot-stable keyset pagination under concurrent writes
-- ✅ Async SQLAlchemy 2.0 + Alembic migrations
-- ✅ Dockerized, documented via Swagger/OpenAPI
-
----
-
-### 🗂️ Team Task Manager — MERN Stack
-
-> *I wanted to build something actually useful, so I made a full team management app. Admins, members, task tracking, analytics — the whole thing. It's live on Vercel right now.*
-
-[![Repo](https://img.shields.io/badge/GitHub-Repo-181717?style=for-the-badge&logo=github)](https://github.com/Ravikiran9988/team-task-manager)
-[![Live](https://img.shields.io/badge/Live-Demo-22C55E?style=for-the-badge&logo=vercel)](https://team-task-manager-wine.vercel.app)
-
-![React](https://img.shields.io/badge/React.js-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
-
-- ✅ JWT Auth with role-based access (Admin & Member)
-- ✅ Task assignment, status tracking & analytics dashboard
-- ✅ Fully deployed and live on Vercel + Render
-
----
-
-### 🤖 CAMX GTM Automation — AI Pipeline
-
-> *What if I could automate cold outreach completely? Built a pipeline that scrapes a conference, researches each company, writes a personalised message using AI, and dumps it all in Google Sheets. Zero manual work.*
-
-[![Repo](https://img.shields.io/badge/GitHub-Repo-181717?style=for-the-badge&logo=github)](https://github.com/Ravikiran9988/camx-gtm-automation)
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-![Groq AI](https://img.shields.io/badge/Groq_AI-00c2ff?style=flat-square)
-
-- ✅ Dynamic scraping + company enrichment with Playwright
-- ✅ AI-generated personalised outreach per lead
-- ✅ Full pipeline — scrape → enrich → write → export to Sheets
-
----
-
-### 🧴 RadiantSkincare — AI Skin Detection
-
-> *Trained an ML model to detect skin conditions from photos, wrapped it in a Flask API, and built a full React frontend. Users get personalised product recommendations too. Built every part myself.*
-
-[![Repo](https://img.shields.io/badge/GitHub-Repo-181717?style=for-the-badge&logo=github)](https://github.com/Ravikiran9988/RadiantSkincare)
-[![Live](https://img.shields.io/badge/Live-Demo-22C55E?style=for-the-badge&logo=vercel)](https://radiantskincare.vercel.app/)
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Deep Learning](https://img.shields.io/badge/Deep_Learning-FF6F00?style=flat-square)
-![React](https://img.shields.io/badge/React.js-61DAFB?style=flat-square&logo=react&logoColor=black)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-
-- ✅ Deep learning model for skin disease detection from photos
-- ✅ Flask REST API + full-stack React frontend
-- ✅ Personalised skincare product recommendations
-
----
-
-### 🆘 Women Safety Application — React Native
-
-> *One tap and your GPS location goes to your emergency contacts instantly. Built this in React Native because it felt like something that should actually exist — not just a portfolio project.*
-
-[![Repo](https://img.shields.io/badge/GitHub-Repo-181717?style=for-the-badge&logo=github)](https://github.com/Ravikiran9988/Women_Safety_Application)
-
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
-![Node](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-
-- ✅ One-tap SOS with real-time GPS tracking
-- ✅ Emergency contact notifications
-- ✅ Admin dashboard for monitoring
-
----
-
-## 🏅 Certifications
-
-<div align="center">
-
-| 🏆 Certification | 🏛️ Issued By |
-|:---|:---|
-| 🐍 Python Programming | Cisco Networking Academy |
-| 🗄️ Oracle Database | Oracle University |
-| 🍃 MongoDB | MongoDB University |
-| ⚡ MERN Stack Development | TASK & Edunet Foundation |
-
-</div>
-
----
-
-## 📊 GitHub Stats
+## GitHub Activity
 
 <div align="center">
 
@@ -280,22 +169,8 @@ Built a production-ready MERN application end-to-end — React UI, Node/Express 
 
 </div>
 
----
+## Connect
 
-## 🤝 Let's Connect
-
-<div align="center">
-
-| | |
-|:---:|:---|
-| 🌐 | [ravikiran9988.github.io/portfolio](https://ravikiran9988.github.io/portfolio/) |
-| 📧 | medicharlaravikiran88@gmail.com |
-| 📱 | +91 93906 38120 |
-| 🔗 | [linkedin.com/in/medicharla-ravi-kiran](https://linkedin.com/in/medicharla-ravi-kiran-565a872b5) |
-| 💻 | [github.com/Ravikiran9988](https://github.com/Ravikiran9988) |
-
-*I reply fast. If you think I'd be a good fit for your team, or just want to talk about a project — message me. I'm always up for it.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c2ff,50:0a2a4a,100:0a0a0f&height=140&section=footer" />
-
-</div>
+- **Portfolio:** https://ravikiran9988.github.io/portfolio/
+- **LinkedIn:** https://www.linkedin.com/in/medicharla-ravi-kiran/
+- **Email:** medicharlaravikiran88@gmail.com
