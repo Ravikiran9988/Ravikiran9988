@@ -109,6 +109,10 @@ A FastAPI catalog backend using async SQLAlchemy, PostgreSQL, Alembic and snapsh
 - [RAG Customer Support Assistant](https://github.com/Ravikiran9988/RAG-Based-Customer-Support-Assistant) — PDF ingestion, FAISS retrieval and source-grounded responses.
 - [Online Retail Sales Analysis](https://github.com/Ravikiran9988/online-retail-sales-analysis) — Snowflake SQL analysis and Streamlit reporting.
 
+## Open-Source Contribution
+
+- [Merged contribution to Clipy](https://github.com/clipy-recorder/clipy/pull/1093) — fixed transcription segments collapsing during silence trimming and added regression coverage.
+
 ## Technical Publications
 
 - [Python: Zero to Advanced](https://github.com/Ravikiran9988/python-zero-to-advanced-book) — a 45-chapter learning book with assignments, workshops and portfolio projects.
